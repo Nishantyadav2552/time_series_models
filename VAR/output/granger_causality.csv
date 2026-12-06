@@ -1,0 +1,13 @@
+Causing_Variable,Caused_Variable,F_Statistic,p_value,Significant_at_5%
+2m_temperature,surface_solar_radiation_downwards,21.2537,6.875325439073929e-10,True
+2m_temperature,total_precipitation,14.9123,3.606388369491173e-07,True
+2m_temperature,2m_dewpoint_temperature,11.058,1.6442331481976687e-05,True
+surface_solar_radiation_downwards,2m_temperature,1.1489,0.3171466882527657,False
+surface_solar_radiation_downwards,total_precipitation,7.4351,0.0006015832098080575,True
+surface_solar_radiation_downwards,2m_dewpoint_temperature,0.3655,0.6938604117708901,False
+total_precipitation,2m_temperature,4.075,0.017091352496276746,True
+total_precipitation,surface_solar_radiation_downwards,66.8701,4.1169516442294024e-29,True
+total_precipitation,2m_dewpoint_temperature,0.3577,0.69930918075615,False
+2m_dewpoint_temperature,2m_temperature,1.7367,0.17628897911918515,False
+2m_dewpoint_temperature,surface_solar_radiation_downwards,13.4817,1.4869197947752201e-06,True
+2m_dewpoint_temperature,total_precipitation,0.3841,0.6811140142269454,False

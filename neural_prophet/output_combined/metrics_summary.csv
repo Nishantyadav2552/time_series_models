@@ -1,0 +1,7 @@
+variable,n_lags,regressors,train_samples,test_samples,MAE,RMSE,R2_Score,MAPE_percent,Pearson_r
+temperature_2m_daily,7,relative_humidity_daily+solar_radiation_downwards_daily+thermal_radiation_downwards_daily+snowfall_daily+snow_depth_daily,1827,365,1.2497,1.6232,0.974,51.21,0.987
+relative_humidity_daily,7,temperature_2m_daily+solar_radiation_downwards_daily+thermal_radiation_downwards_daily+snowfall_daily+snow_depth_daily,1827,365,6.1411,8.2784,0.7112,10.22,0.8457
+solar_radiation_downwards_daily,7,temperature_2m_daily+relative_humidity_daily+thermal_radiation_downwards_daily+snowfall_daily+snow_depth_daily,1827,365,1.6651,2.4741,0.8614,11.15,0.9281
+thermal_radiation_downwards_daily,7,temperature_2m_daily+relative_humidity_daily+solar_radiation_downwards_daily+snowfall_daily+snow_depth_daily,1827,365,0.7326,0.9543,0.9646,4.13,0.9826
+snowfall_daily,7,temperature_2m_daily+relative_humidity_daily+solar_radiation_downwards_daily+thermal_radiation_downwards_daily+snow_depth_daily,1827,365,2.3208,4.7133,0.5369,97638.27,0.7789
+snow_depth_daily,7,temperature_2m_daily+relative_humidity_daily+solar_radiation_downwards_daily+thermal_radiation_downwards_daily+snowfall_daily,1827,365,4.099,6.9322,0.9936,332.38,0.9968

@@ -1,0 +1,304 @@
+  Summary of Regression Results   
+==================================
+Model:                         VAR
+Method:                        OLS
+Date:           Mon, 07, Dec, 2026
+Time:                     03:07:52
+--------------------------------------------------------------------
+No. of Equations:         6.00000    BIC:                    12.7120
+Nobs:                     1821.00    HQIC:                   12.2425
+Log likelihood:          -26154.2    FPE:                    157640.
+AIC:                      11.9680    Det(Omega_mle):         137927.
+--------------------------------------------------------------------
+Results for equation temperature_2m_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                        0.314281         1.877858            0.167           0.867
+fourier_sin_1                               -0.368796         0.166400           -2.216           0.027
+fourier_cos_1                               -2.220971         0.385411           -5.763           0.000
+fourier_sin_2                                0.459995         0.089380            5.147           0.000
+fourier_cos_2                               -0.183299         0.085558           -2.142           0.032
+L1.temperature_2m_daily                      0.642048         0.036201           17.736           0.000
+L1.relative_humidity_daily                  -0.068133         0.006983           -9.757           0.000
+L1.solar_radiation_downwards_daily           0.098874         0.020622            4.795           0.000
+L1.thermal_radiation_downwards_daily         0.402296         0.047596            8.452           0.000
+L1.snowfall_daily                            0.027570         0.012801            2.154           0.031
+L1.snow_depth_daily                         -0.050803         0.017281           -2.940           0.003
+L2.temperature_2m_daily                      0.139988         0.044540            3.143           0.002
+L2.relative_humidity_daily                   0.054332         0.007710            7.047           0.000
+L2.solar_radiation_downwards_daily          -0.053339         0.022145           -2.409           0.016
+L2.thermal_radiation_downwards_daily        -0.267566         0.055670           -4.806           0.000
+L2.snowfall_daily                           -0.020389         0.016227           -1.256           0.209
+L2.snow_depth_daily                          0.036962         0.025309            1.460           0.144
+L3.temperature_2m_daily                     -0.082574         0.044958           -1.837           0.066
+L3.relative_humidity_daily                  -0.016034         0.007935           -2.021           0.043
+L3.solar_radiation_downwards_daily          -0.003760         0.022359           -0.168           0.866
+L3.thermal_radiation_downwards_daily         0.049097         0.057442            0.855           0.393
+L3.snowfall_daily                           -0.035257         0.017007           -2.073           0.038
+L3.snow_depth_daily                          0.027271         0.025464            1.071           0.284
+L4.temperature_2m_daily                      0.164384         0.044940            3.658           0.000
+L4.relative_humidity_daily                   0.014366         0.007899            1.819           0.069
+L4.solar_radiation_downwards_daily          -0.028469         0.022287           -1.277           0.201
+L4.thermal_radiation_downwards_daily        -0.125022         0.057031           -2.192           0.028
+L4.snowfall_daily                            0.013063         0.017028            0.767           0.443
+L4.snow_depth_daily                         -0.049883         0.025540           -1.953           0.051
+L5.temperature_2m_daily                     -0.049484         0.043851           -1.128           0.259
+L5.relative_humidity_daily                   0.001104         0.007643            0.144           0.885
+L5.solar_radiation_downwards_daily          -0.010333         0.022094           -0.468           0.640
+L5.thermal_radiation_downwards_daily        -0.045746         0.056416           -0.811           0.417
+L5.snowfall_daily                           -0.024352         0.016683           -1.460           0.144
+L5.snow_depth_daily                          0.075389         0.024548            3.071           0.002
+L6.temperature_2m_daily                      0.004822         0.032434            0.149           0.882
+L6.relative_humidity_daily                   0.004572         0.005629            0.812           0.417
+L6.solar_radiation_downwards_daily          -0.012958         0.020917           -0.619           0.536
+L6.thermal_radiation_downwards_daily        -0.013752         0.051463           -0.267           0.789
+L6.snowfall_daily                           -0.044817         0.013046           -3.435           0.001
+L6.snow_depth_daily                         -0.041124         0.015579           -2.640           0.008
+=======================================================================================================
+
+Results for equation relative_humidity_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                      -31.097906         8.671930           -3.586           0.000
+fourier_sin_1                                0.022262         0.768434            0.029           0.977
+fourier_cos_1                                7.743182         1.779822            4.351           0.000
+fourier_sin_2                               -1.052621         0.412754           -2.550           0.011
+fourier_cos_2                               -0.256620         0.395107           -0.649           0.516
+L1.temperature_2m_daily                      0.423553         0.167175            2.534           0.011
+L1.relative_humidity_daily                   0.316521         0.032249            9.815           0.000
+L1.solar_radiation_downwards_daily           0.731154         0.095231            7.678           0.000
+L1.thermal_radiation_downwards_daily         4.080306         0.219800           18.564           0.000
+L1.snowfall_daily                            0.068002         0.059117            1.150           0.250
+L1.snow_depth_daily                         -0.292386         0.079805           -3.664           0.000
+L2.temperature_2m_daily                     -0.520019         0.205687           -2.528           0.011
+L2.relative_humidity_daily                   0.079340         0.035605            2.228           0.026
+L2.solar_radiation_downwards_daily          -0.171035         0.102266           -1.672           0.094
+L2.thermal_radiation_downwards_daily        -1.372776         0.257083           -5.340           0.000
+L2.snowfall_daily                            0.129493         0.074934            1.728           0.084
+L2.snow_depth_daily                          0.177044         0.116877            1.515           0.130
+L3.temperature_2m_daily                     -0.148174         0.207614           -0.714           0.475
+L3.relative_humidity_daily                  -0.050622         0.036643           -1.381           0.167
+L3.solar_radiation_downwards_daily           0.156798         0.103253            1.519           0.129
+L3.thermal_radiation_downwards_daily         0.513089         0.265267            1.934           0.053
+L3.snowfall_daily                            0.065775         0.078539            0.837           0.402
+L3.snow_depth_daily                          0.128990         0.117592            1.097           0.273
+L4.temperature_2m_daily                      0.071090         0.207532            0.343           0.732
+L4.relative_humidity_daily                   0.076606         0.036479            2.100           0.036
+L4.solar_radiation_downwards_daily          -0.004541         0.102922           -0.044           0.965
+L4.thermal_radiation_downwards_daily        -0.333754         0.263369           -1.267           0.205
+L4.snowfall_daily                            0.020758         0.078636            0.264           0.792
+L4.snow_depth_daily                         -0.145387         0.117942           -1.233           0.218
+L5.temperature_2m_daily                     -0.607266         0.202504           -2.999           0.003
+L5.relative_humidity_daily                   0.041804         0.035293            1.184           0.236
+L5.solar_radiation_downwards_daily           0.196348         0.102032            1.924           0.054
+L5.thermal_radiation_downwards_daily         0.230669         0.260530            0.885           0.376
+L5.snowfall_daily                           -0.003283         0.077041           -0.043           0.966
+L5.snow_depth_daily                          0.223033         0.113363            1.967           0.049
+L6.temperature_2m_daily                      0.388840         0.149779            2.596           0.009
+L6.relative_humidity_daily                   0.010849         0.025995            0.417           0.676
+L6.solar_radiation_downwards_daily          -0.090990         0.096595           -0.942           0.346
+L6.thermal_radiation_downwards_daily        -0.393471         0.237655           -1.656           0.098
+L6.snowfall_daily                           -0.052346         0.060245           -0.869           0.385
+L6.snow_depth_daily                         -0.102620         0.071944           -1.426           0.154
+=======================================================================================================
+
+Results for equation solar_radiation_downwards_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                       30.483832         3.275946            9.305           0.000
+fourier_sin_1                                1.267971         0.290287            4.368           0.000
+fourier_cos_1                               -6.794063         0.672353          -10.105           0.000
+fourier_sin_2                               -0.245659         0.155924           -1.576           0.115
+fourier_cos_2                               -1.076250         0.149257           -7.211           0.000
+L1.temperature_2m_daily                      0.252324         0.063153            3.995           0.000
+L1.relative_humidity_daily                   0.099316         0.012182            8.152           0.000
+L1.solar_radiation_downwards_daily           0.102041         0.035975            2.836           0.005
+L1.thermal_radiation_downwards_daily        -1.273623         0.083033          -15.339           0.000
+L1.snowfall_daily                           -0.041283         0.022332           -1.849           0.065
+L1.snow_depth_daily                          0.159759         0.030147            5.299           0.000
+L2.temperature_2m_daily                     -0.175910         0.077701           -2.264           0.024
+L2.relative_humidity_daily                  -0.060101         0.013450           -4.468           0.000
+L2.solar_radiation_downwards_daily           0.035335         0.038632            0.915           0.360
+L2.thermal_radiation_downwards_daily         0.293643         0.097117            3.024           0.002
+L2.snowfall_daily                           -0.053715         0.028308           -1.898           0.058
+L2.snow_depth_daily                         -0.172352         0.044152           -3.904           0.000
+L3.temperature_2m_daily                      0.102626         0.078429            1.309           0.191
+L3.relative_humidity_daily                   0.024430         0.013842            1.765           0.078
+L3.solar_radiation_downwards_daily           0.024623         0.039005            0.631           0.528
+L3.thermal_radiation_downwards_daily        -0.023514         0.100208           -0.235           0.814
+L3.snowfall_daily                            0.084327         0.029669            2.842           0.004
+L3.snow_depth_daily                         -0.042700         0.044422           -0.961           0.336
+L4.temperature_2m_daily                     -0.138026         0.078398           -1.761           0.078
+L4.relative_humidity_daily                  -0.020021         0.013780           -1.453           0.146
+L4.solar_radiation_downwards_daily           0.056925         0.038880            1.464           0.143
+L4.thermal_radiation_downwards_daily         0.090967         0.099491            0.914           0.361
+L4.snowfall_daily                            0.009422         0.029706            0.317           0.751
+L4.snow_depth_daily                          0.101305         0.044554            2.274           0.023
+L5.temperature_2m_daily                      0.157137         0.076499            2.054           0.040
+L5.relative_humidity_daily                  -0.002040         0.013333           -0.153           0.878
+L5.solar_radiation_downwards_daily          -0.029207         0.038544           -0.758           0.449
+L5.thermal_radiation_downwards_daily        -0.063236         0.098419           -0.643           0.521
+L5.snowfall_daily                            0.034546         0.029103            1.187           0.235
+L5.snow_depth_daily                         -0.091944         0.042825           -2.147           0.032
+L6.temperature_2m_daily                     -0.052183         0.056581           -0.922           0.356
+L6.relative_humidity_daily                  -0.000824         0.009820           -0.084           0.933
+L6.solar_radiation_downwards_daily           0.034110         0.036490            0.935           0.350
+L6.thermal_radiation_downwards_daily         0.052297         0.089778            0.583           0.560
+L6.snowfall_daily                            0.011959         0.022758            0.525           0.599
+L6.snow_depth_daily                          0.051382         0.027178            1.891           0.059
+=======================================================================================================
+
+Results for equation thermal_radiation_downwards_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                       -0.695844         1.933095           -0.360           0.719
+fourier_sin_1                               -0.245967         0.171295           -1.436           0.151
+fourier_cos_1                               -0.218340         0.396747           -0.550           0.582
+fourier_sin_2                                0.384520         0.092009            4.179           0.000
+fourier_cos_2                                0.151492         0.088075            1.720           0.085
+L1.temperature_2m_daily                     -0.064536         0.037266           -1.732           0.083
+L1.relative_humidity_daily                  -0.070815         0.007189           -9.851           0.000
+L1.solar_radiation_downwards_daily           0.131469         0.021228            6.193           0.000
+L1.thermal_radiation_downwards_daily         1.098492         0.048997           22.420           0.000
+L1.snowfall_daily                            0.022152         0.013178            1.681           0.093
+L1.snow_depth_daily                         -0.091523         0.017790           -5.145           0.000
+L2.temperature_2m_daily                      0.083895         0.045851            1.830           0.067
+L2.relative_humidity_daily                   0.029871         0.007937            3.764           0.000
+L2.solar_radiation_downwards_daily          -0.031436         0.022796           -1.379           0.168
+L2.thermal_radiation_downwards_daily        -0.130530         0.057307           -2.278           0.023
+L2.snowfall_daily                            0.027796         0.016704            1.664           0.096
+L2.snow_depth_daily                          0.058988         0.026054            2.264           0.024
+L3.temperature_2m_daily                     -0.056163         0.046280           -1.214           0.225
+L3.relative_humidity_daily                  -0.011255         0.008168           -1.378           0.168
+L3.solar_radiation_downwards_daily           0.012281         0.023016            0.534           0.594
+L3.thermal_radiation_downwards_daily         0.073831         0.059132            1.249           0.212
+L3.snowfall_daily                           -0.036286         0.017507           -2.073           0.038
+L3.snow_depth_daily                          0.065637         0.026213            2.504           0.012
+L4.temperature_2m_daily                      0.083388         0.046262            1.803           0.071
+L4.relative_humidity_daily                   0.012475         0.008132            1.534           0.125
+L4.solar_radiation_downwards_daily          -0.012837         0.022943           -0.560           0.576
+L4.thermal_radiation_downwards_daily        -0.075456         0.058709           -1.285           0.199
+L4.snowfall_daily                            0.003154         0.017529            0.180           0.857
+L4.snow_depth_daily                         -0.059654         0.026291           -2.269           0.023
+L5.temperature_2m_daily                     -0.173334         0.045141           -3.840           0.000
+L5.relative_humidity_daily                  -0.003489         0.007867           -0.443           0.657
+L5.solar_radiation_downwards_daily           0.024464         0.022744            1.076           0.282
+L5.thermal_radiation_downwards_daily         0.091719         0.058076            1.579           0.114
+L5.snowfall_daily                           -0.027499         0.017174           -1.601           0.109
+L5.snow_depth_daily                          0.060383         0.025270            2.389           0.017
+L6.temperature_2m_daily                      0.049316         0.033388            1.477           0.140
+L6.relative_humidity_daily                   0.000084         0.005795            0.015           0.988
+L6.solar_radiation_downwards_daily          -0.003777         0.021532           -0.175           0.861
+L6.thermal_radiation_downwards_daily         0.016343         0.052977            0.308           0.758
+L6.snowfall_daily                           -0.023074         0.013429           -1.718           0.086
+L6.snow_depth_daily                         -0.037069         0.016037           -2.311           0.021
+=======================================================================================================
+
+Results for equation snowfall_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                      -28.403554         5.812827           -4.886           0.000
+fourier_sin_1                                0.791415         0.515084            1.536           0.124
+fourier_cos_1                                5.800193         1.193021            4.862           0.000
+fourier_sin_2                               -0.626689         0.276671           -2.265           0.024
+fourier_cos_2                               -0.283679         0.264842           -1.071           0.284
+L1.temperature_2m_daily                     -0.099351         0.112058           -0.887           0.375
+L1.relative_humidity_daily                  -0.077193         0.021616           -3.571           0.000
+L1.solar_radiation_downwards_daily           0.264574         0.063834            4.145           0.000
+L1.thermal_radiation_downwards_daily         1.306296         0.147333            8.866           0.000
+L1.snowfall_daily                            0.548371         0.039626           13.839           0.000
+L1.snow_depth_daily                         -0.345145         0.053493           -6.452           0.000
+L2.temperature_2m_daily                     -0.016266         0.137873           -0.118           0.906
+L2.relative_humidity_daily                   0.060471         0.023866            2.534           0.011
+L2.solar_radiation_downwards_daily           0.012989         0.068549            0.189           0.850
+L2.thermal_radiation_downwards_daily        -0.197147         0.172324           -1.144           0.253
+L2.snowfall_daily                            0.021492         0.050229            0.428           0.669
+L2.snow_depth_daily                          0.402540         0.078343            5.138           0.000
+L3.temperature_2m_daily                     -0.099365         0.139165           -0.714           0.475
+L3.relative_humidity_daily                  -0.007233         0.024562           -0.294           0.768
+L3.solar_radiation_downwards_daily          -0.000083         0.069211           -0.001           0.999
+L3.thermal_radiation_downwards_daily        -0.085878         0.177810           -0.483           0.629
+L3.snowfall_daily                           -0.068619         0.052645           -1.303           0.192
+L3.snow_depth_daily                         -0.044422         0.078822           -0.564           0.573
+L4.temperature_2m_daily                      0.148157         0.139110            1.065           0.287
+L4.relative_humidity_daily                   0.009141         0.024452            0.374           0.709
+L4.solar_radiation_downwards_daily          -0.048293         0.068989           -0.700           0.484
+L4.thermal_radiation_downwards_daily        -0.015677         0.176537           -0.089           0.929
+L4.snowfall_daily                            0.016029         0.052710            0.304           0.761
+L4.snow_depth_daily                         -0.002690         0.079057           -0.034           0.973
+L5.temperature_2m_daily                     -0.243774         0.135739           -1.796           0.073
+L5.relative_humidity_daily                   0.029867         0.023657            1.262           0.207
+L5.solar_radiation_downwards_daily           0.063723         0.068392            0.932           0.351
+L5.thermal_radiation_downwards_daily         0.096900         0.174634            0.555           0.579
+L5.snowfall_daily                           -0.097991         0.051641           -1.898           0.058
+L5.snow_depth_daily                          0.091638         0.075988            1.206           0.228
+L6.temperature_2m_daily                      0.044655         0.100398            0.445           0.656
+L6.relative_humidity_daily                  -0.002335         0.017425           -0.134           0.893
+L6.solar_radiation_downwards_daily           0.058236         0.064748            0.899           0.368
+L6.thermal_radiation_downwards_daily        -0.010472         0.159301           -0.066           0.948
+L6.snowfall_daily                           -0.030662         0.040383           -0.759           0.448
+L6.snow_depth_daily                         -0.105032         0.048224           -2.178           0.029
+=======================================================================================================
+
+Results for equation snow_depth_daily
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                      -22.665855         3.951303           -5.736           0.000
+fourier_sin_1                                0.365476         0.350131            1.044           0.297
+fourier_cos_1                                4.296808         0.810963            5.298           0.000
+fourier_sin_2                               -0.432182         0.188068           -2.298           0.022
+fourier_cos_2                               -0.435024         0.180028           -2.416           0.016
+L1.temperature_2m_daily                     -0.232257         0.076172           -3.049           0.002
+L1.relative_humidity_daily                  -0.047419         0.014694           -3.227           0.001
+L1.solar_radiation_downwards_daily           0.407238         0.043391            9.385           0.000
+L1.thermal_radiation_downwards_daily         1.296723         0.100150           12.948           0.000
+L1.snowfall_daily                            0.783924         0.026936           29.103           0.000
+L1.snow_depth_daily                          0.859254         0.036362           23.630           0.000
+L2.temperature_2m_daily                     -0.212985         0.093720           -2.273           0.023
+L2.relative_humidity_daily                   0.016342         0.016223            1.007           0.314
+L2.solar_radiation_downwards_daily          -0.143769         0.046597           -3.085           0.002
+L2.thermal_radiation_downwards_daily        -0.346299         0.117138           -2.956           0.003
+L2.snowfall_daily                           -0.285388         0.034143           -8.359           0.000
+L2.snow_depth_daily                          0.281912         0.053254            5.294           0.000
+L3.temperature_2m_daily                      0.029115         0.094598            0.308           0.758
+L3.relative_humidity_daily                  -0.019767         0.016696           -1.184           0.236
+L3.solar_radiation_downwards_daily           0.012396         0.047046            0.263           0.792
+L3.thermal_radiation_downwards_daily        -0.042512         0.120867           -0.352           0.725
+L3.snowfall_daily                           -0.122846         0.035786           -3.433           0.001
+L3.snow_depth_daily                         -0.085560         0.053580           -1.597           0.110
+L4.temperature_2m_daily                      0.259573         0.094561            2.745           0.006
+L4.relative_humidity_daily                   0.032924         0.016621            1.981           0.048
+L4.solar_radiation_downwards_daily          -0.037236         0.046896           -0.794           0.427
+L4.thermal_radiation_downwards_daily        -0.097641         0.120002           -0.814           0.416
+L4.snowfall_daily                           -0.088930         0.035830           -2.482           0.013
+L4.snow_depth_daily                          0.001388         0.053739            0.026           0.979
+L5.temperature_2m_daily                     -0.316321         0.092269           -3.428           0.001
+L5.relative_humidity_daily                  -0.014731         0.016081           -0.916           0.360
+L5.solar_radiation_downwards_daily           0.092414         0.046490            1.988           0.047
+L5.thermal_radiation_downwards_daily         0.245078         0.118709            2.065           0.039
+L5.snowfall_daily                           -0.171000         0.035103           -4.871           0.000
+L5.snow_depth_daily                          0.155833         0.051653            3.017           0.003
+L6.temperature_2m_daily                      0.215795         0.068246            3.162           0.002
+L6.relative_humidity_daily                   0.027132         0.011844            2.291           0.022
+L6.solar_radiation_downwards_daily          -0.047547         0.044013           -1.080           0.280
+L6.thermal_radiation_downwards_daily        -0.165606         0.108286           -1.529           0.126
+L6.snowfall_daily                           -0.116044         0.027450           -4.227           0.000
+L6.snow_depth_daily                         -0.221793         0.032781           -6.766           0.000
+=======================================================================================================
+
+Correlation matrix of residuals
+                                     temperature_2m_daily  relative_humidity_daily  solar_radiation_downwards_daily  thermal_radiation_downwards_daily  snowfall_daily  snow_depth_daily
+temperature_2m_daily                             1.000000                -0.143792                        -0.106053                           0.538642        0.288573          0.227398
+relative_humidity_daily                         -0.143792                 1.000000                        -0.393588                           0.474555        0.296693          0.271271
+solar_radiation_downwards_daily                 -0.106053                -0.393588                         1.000000                          -0.650048       -0.542829         -0.473679
+thermal_radiation_downwards_daily                0.538642                 0.474555                        -0.650048                           1.000000        0.555818          0.435271
+snowfall_daily                                   0.288573                 0.296693                        -0.542829                           0.555818        1.000000          0.761106
+snow_depth_daily                                 0.227398                 0.271271                        -0.473679                           0.435271        0.761106          1.000000
+
+

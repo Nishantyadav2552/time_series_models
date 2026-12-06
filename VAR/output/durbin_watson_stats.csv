@@ -1,0 +1,5 @@
+Variable,Durbin_Watson,Interpretation
+2m_temperature,2.0265,No autocorrelation (~2.0)
+surface_solar_radiation_downwards,2.0903,No autocorrelation (~2.0)
+total_precipitation,2.0617,No autocorrelation (~2.0)
+2m_dewpoint_temperature,2.0285,No autocorrelation (~2.0)

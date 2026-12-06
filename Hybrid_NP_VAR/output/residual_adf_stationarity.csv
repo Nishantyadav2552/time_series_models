@@ -1,0 +1,7 @@
+Variable,ADF_Statistic,p_value,Stationary
+temperature_2m_daily,-6.705,3.805329631545771e-09,True
+relative_humidity_daily,-23.6664,0.0,True
+solar_radiation_downwards_daily,-27.5941,0.0,True
+thermal_radiation_downwards_daily,-17.6766,3.624124447827139e-30,True
+snowfall_daily,-9.0931,3.778260104316945e-15,True
+snow_depth_daily,-3.766,0.0032751123971604484,True

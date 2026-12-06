@@ -1,0 +1,2 @@
+variable,n_lags,regressors,train_samples,test_samples,MAE,RMSE,R2_Score,MAPE_percent,Pearson_r
+2m_temperature,14,surface_solar_radiation_downwards+total_precipitation+2m_dewpoint_temperature,730,366,1.0624,1.4169,0.9594,5.3,0.9798

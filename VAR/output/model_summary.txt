@@ -1,0 +1,80 @@
+  Summary of Regression Results   
+==================================
+Model:                         VAR
+Method:                        OLS
+Date:           Wed, 28, Oct, 2026
+Time:                     07:54:24
+--------------------------------------------------------------------
+No. of Equations:         4.00000    BIC:                    5.63505
+Nobs:                     727.000    HQIC:                   5.49549
+Log likelihood:          -6056.01    FPE:                    223.143
+AIC:                      5.40781    Det(Omega_mle):         212.427
+--------------------------------------------------------------------
+Results for equation 2m_temperature
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                       -0.006721         0.039708           -0.169           0.866
+L1.2m_temperature                            0.067034         0.038900            1.723           0.085
+L1.surface_solar_radiation_downwards         0.012233         0.025210            0.485           0.628
+L1.total_precipitation                      -0.018212         0.006505           -2.800           0.005
+L1.2m_dewpoint_temperature                  -0.013231         0.025610           -0.517           0.605
+L2.2m_temperature                           -0.162470         0.040151           -4.046           0.000
+L2.surface_solar_radiation_downwards        -0.029755         0.023283           -1.278           0.201
+L2.total_precipitation                       0.002397         0.007020            0.341           0.733
+L2.2m_dewpoint_temperature                  -0.042686         0.025550           -1.671           0.095
+=======================================================================================================
+
+Results for equation surface_solar_radiation_downwards
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                       -0.005147         0.061307           -0.084           0.933
+L1.2m_temperature                            0.307889         0.060059            5.126           0.000
+L1.surface_solar_radiation_downwards        -0.227965         0.038924           -5.857           0.000
+L1.total_precipitation                      -0.116054         0.010043          -11.556           0.000
+L1.2m_dewpoint_temperature                  -0.205320         0.039541           -5.193           0.000
+L2.2m_temperature                           -0.255042         0.061991           -4.114           0.000
+L2.surface_solar_radiation_downwards        -0.233973         0.035948           -6.509           0.000
+L2.total_precipitation                      -0.014364         0.010838           -1.325           0.185
+L2.2m_dewpoint_temperature                   0.036146         0.039448            0.916           0.360
+=======================================================================================================
+
+Results for equation total_precipitation
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                        0.004775         0.219130            0.022           0.983
+L1.2m_temperature                           -0.603900         0.214671           -2.813           0.005
+L1.surface_solar_radiation_downwards        -0.475599         0.139126           -3.418           0.001
+L1.total_precipitation                       0.037368         0.035896            1.041           0.298
+L1.2m_dewpoint_temperature                   0.060440         0.141331            0.428           0.669
+L2.2m_temperature                            1.047543         0.221577            4.728           0.000
+L2.surface_solar_radiation_downwards         0.117363         0.128488            0.913           0.361
+L2.total_precipitation                      -0.401059         0.038738          -10.353           0.000
+L2.2m_dewpoint_temperature                   0.095470         0.140999            0.677           0.498
+=======================================================================================================
+
+Results for equation 2m_dewpoint_temperature
+=======================================================================================================
+                                          coefficient       std. error           t-stat            prob
+-------------------------------------------------------------------------------------------------------
+const                                       -0.003130         0.058277           -0.054           0.957
+L1.2m_temperature                            0.262215         0.057091            4.593           0.000
+L1.surface_solar_radiation_downwards        -0.026376         0.037000           -0.713           0.476
+L1.total_precipitation                       0.000803         0.009546            0.084           0.933
+L1.2m_dewpoint_temperature                   0.236239         0.037587            6.285           0.000
+L2.2m_temperature                            0.054976         0.058928            0.933           0.351
+L2.surface_solar_radiation_downwards         0.009827         0.034171            0.288           0.774
+L2.total_precipitation                      -0.008579         0.010302           -0.833           0.405
+L2.2m_dewpoint_temperature                  -0.164316         0.037498           -4.382           0.000
+=======================================================================================================
+
+Correlation matrix of residuals
+                                     2m_temperature  surface_solar_radiation_downwards  total_precipitation  2m_dewpoint_temperature
+2m_temperature                             1.000000                           0.258638            -0.225686                -0.110580
+surface_solar_radiation_downwards          0.258638                           1.000000            -0.314862                -0.188554
+total_precipitation                       -0.225686                          -0.314862             1.000000                 0.059808
+2m_dewpoint_temperature                   -0.110580                          -0.188554             0.059808                 1.000000
+
+

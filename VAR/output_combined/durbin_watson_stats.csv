@@ -1,0 +1,7 @@
+Variable,Durbin_Watson,Interpretation
+temperature_2m_daily,1.9995,No autocorrelation (~2.0)
+relative_humidity_daily,1.9977,No autocorrelation (~2.0)
+solar_radiation_downwards_daily,1.9984,No autocorrelation (~2.0)
+thermal_radiation_downwards_daily,1.9968,No autocorrelation (~2.0)
+snowfall_daily,2.0059,No autocorrelation (~2.0)
+snow_depth_daily,1.9996,No autocorrelation (~2.0)
